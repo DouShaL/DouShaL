@@ -29,7 +29,6 @@
 | --- | --- | --- |
 | [苏州科技大学校园网登录脚本](https://github.com/DouShaL/USTS-Network-Login-Script) | GitHub | 用脚本简化校园网网页登录和认证流程。 |
 | [云服务器穿透校园网](https://gitee.com/doushal/frp) | Gitee | 使用 frp 连接校园网内主机与公网云服务器，便于远程访问内网服务。 |
-| [苏科大校园网自动认证脚本](https://gitee.com/doushal/USTS-NETWORK) | Gitee | Shell 自动化脚本，包含网络检测、IP 获取和自动登录流程。 |
 
 ### ✍️ 写在这里
 
